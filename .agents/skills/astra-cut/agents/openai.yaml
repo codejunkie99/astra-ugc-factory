@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Cut Review"
+  short_description: "Edit, verify and compare vertical cuts"
+  default_prompt: "Use $astra-cut. Export two cuts and tell me exactly what changed."

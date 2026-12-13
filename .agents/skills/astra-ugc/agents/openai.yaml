@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra UGC Factory"
+  short_description: "Plan and render vertical creator ads"
+  default_prompt: "Use $astra-ugc. Turn my product brief into three vertical cuts and a shoot list."

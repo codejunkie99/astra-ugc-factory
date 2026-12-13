@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Shoot Director"
+  short_description: "Plan takes and product continuity"
+  default_prompt: "Use $astra-shoot. Prepare a shoot list that keeps my product and presenter consistent."

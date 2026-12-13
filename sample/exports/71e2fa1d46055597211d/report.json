@@ -1,0 +1,22 @@
+{
+  "frames": 435,
+  "duration": 14.5,
+  "audio_seconds": 14.5,
+  "checks": {
+    "size": true,
+    "frames": true,
+    "rate": true,
+    "time": true,
+    "sync": true,
+    "codecs": true,
+    "audio": true
+  },
+  "peak_db": -0.5,
+  "id": "71e2fa1d46055597211d",
+  "variant": "C1",
+  "width": 720,
+  "hook": "That twist is a tiny rotation.",
+  "close": "Try the Astra Motion starter.",
+  "rev": 1,
+  "cards": 0
+}

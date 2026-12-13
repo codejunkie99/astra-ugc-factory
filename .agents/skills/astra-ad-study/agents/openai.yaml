@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Ad Study"
+  short_description: "Analyze ad timing and physical proof"
+  default_prompt: "Use $astra-ad-study. Study the uploaded reference and suggest three original opening shots."

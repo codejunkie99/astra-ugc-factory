@@ -1,0 +1,22 @@
+{
+  "frames": 435,
+  "duration": 14.5,
+  "audio_seconds": 14.5,
+  "checks": {
+    "size": true,
+    "frames": true,
+    "rate": true,
+    "time": true,
+    "sync": true,
+    "codecs": true,
+    "audio": true
+  },
+  "peak_db": -0.5,
+  "id": "fadde68a9caea50f7b6a",
+  "variant": "A1",
+  "width": 720,
+  "hook": "This started as one circle.",
+  "close": "Try the Astra Motion starter.",
+  "rev": 1,
+  "cards": 0
+}

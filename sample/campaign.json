@@ -1,0 +1,282 @@
+{
+  "title": "The circle trick",
+  "product": "Astra Motion",
+  "audience": "Designers curious about creative coding",
+  "problem": "A blank timeline makes a complicated animation feel impossible.",
+  "evidence": "The source draws 48 projected rings in orbit.mjs. The complete animation is 15 seconds.",
+  "action": "Try the starter or save this technique for a project.",
+  "look": "A screen recording of the actual animation. Warm paper, a red point and black ink. Cut on the turn. Keep the ring centered.",
+  "disclosure": "",
+  "style": "paper",
+  "music": "047a53e55dd1b561",
+  "voice": "",
+  "bed": 85,
+  "position": "lower",
+  "id": "studio",
+  "rev": 1,
+  "beats": {
+    "A": {
+      "line": "This started as one circle.",
+      "shot": "Open on the finished loop. Let it turn before the cut.",
+      "asset": "c58e78bc22f6209d",
+      "start": 0,
+      "seconds": 2.4,
+      "mute": false,
+      "fit": "fill"
+    },
+    "B": {
+      "line": "Guess how many rings.",
+      "shot": "Hold on the paper version while the overlap changes.",
+      "asset": "210464393a2249d4",
+      "start": 0,
+      "seconds": 2.4,
+      "mute": false,
+      "fit": "fill"
+    },
+    "C": {
+      "line": "That twist is a tiny rotation.",
+      "shot": "Begin in close-up on the instant the figure twists.",
+      "asset": "0c9dfb3552931d30",
+      "start": 0,
+      "seconds": 2.4,
+      "mute": false,
+      "fit": "fill"
+    },
+    "demo": {
+      "line": "First, draw one ring.",
+      "shot": "Follow the red point around its center.",
+      "asset": "cfc1e29bfc7b2412",
+      "start": 0,
+      "seconds": 2.7,
+      "mute": false,
+      "fit": "fill"
+    },
+    "proof": {
+      "line": "Now make 48 of them.",
+      "shot": "Keep the same center as the copies fan apart.",
+      "asset": "a321b8b1a91a1111",
+      "start": 0,
+      "seconds": 2.8,
+      "mute": false,
+      "fit": "fill"
+    },
+    "result": {
+      "line": "Turn each copy a little.",
+      "shot": "Show the open fan turning into a closed loop.",
+      "asset": "85bb95a167beddea",
+      "start": 0,
+      "seconds": 3.6,
+      "mute": false,
+      "fit": "fill"
+    },
+    "1": {
+      "line": "Try the Astra Motion starter.",
+      "shot": "Land on the wordmark and leave a beat.",
+      "asset": "abb2e3bff91771d3",
+      "start": 0,
+      "seconds": 3,
+      "mute": false,
+      "fit": "fill"
+    },
+    "2": {
+      "line": "Save this for your next loop.",
+      "shot": "Land on the wordmark and leave a beat.",
+      "asset": "abb2e3bff91771d3",
+      "start": 0,
+      "seconds": 3,
+      "mute": false,
+      "fit": "fill"
+    }
+  },
+  "media": {
+    "743676a29a5d96bf": {
+      "id": "743676a29a5d96bf",
+      "name": "Original motion study.mp4",
+      "file": "743676a29a5d96bf.mp4",
+      "seconds": 15.0,
+      "audio": true,
+      "peaks": [
+        2.75,
+        4.75,
+        5.5,
+        8.5,
+        9.25,
+        10.25,
+        11.25,
+        12.0
+      ],
+      "quiet": [],
+      "sampled": 15.0,
+      "kind": "ref",
+      "original": "video"
+    },
+    "c58e78bc22f6209d": {
+      "id": "c58e78bc22f6209d",
+      "name": "Take A.mp4",
+      "file": "c58e78bc22f6209d.mp4",
+      "seconds": 2.4,
+      "audio": false,
+      "peaks": [],
+      "quiet": [],
+      "sampled": 2.4,
+      "kind": "video"
+    },
+    "210464393a2249d4": {
+      "id": "210464393a2249d4",
+      "name": "Take B.mp4",
+      "file": "210464393a2249d4.mp4",
+      "seconds": 2.4,
+      "audio": false,
+      "peaks": [
+        2.25
+      ],
+      "quiet": [],
+      "sampled": 2.4,
+      "kind": "video"
+    },
+    "0c9dfb3552931d30": {
+      "id": "0c9dfb3552931d30",
+      "name": "Take C.mp4",
+      "file": "0c9dfb3552931d30.mp4",
+      "seconds": 2.4,
+      "audio": false,
+      "peaks": [],
+      "quiet": [],
+      "sampled": 2.4,
+      "kind": "video"
+    },
+    "cfc1e29bfc7b2412": {
+      "id": "cfc1e29bfc7b2412",
+      "name": "Take demo.mp4",
+      "file": "cfc1e29bfc7b2412.mp4",
+      "seconds": 2.7,
+      "audio": false,
+      "peaks": [],
+      "quiet": [],
+      "sampled": 2.7,
+      "kind": "video"
+    },
+    "a321b8b1a91a1111": {
+      "id": "a321b8b1a91a1111",
+      "name": "Take proof.mp4",
+      "file": "a321b8b1a91a1111.mp4",
+      "seconds": 2.8,
+      "audio": false,
+      "peaks": [
+        2.25
+      ],
+      "quiet": [],
+      "sampled": 2.8,
+      "kind": "video"
+    },
+    "85bb95a167beddea": {
+      "id": "85bb95a167beddea",
+      "name": "Take result.mp4",
+      "file": "85bb95a167beddea.mp4",
+      "seconds": 3.6,
+      "audio": false,
+      "peaks": [],
+      "quiet": [],
+      "sampled": 3.6,
+      "kind": "video"
+    },
+    "abb2e3bff91771d3": {
+      "id": "abb2e3bff91771d3",
+      "name": "Take 1.mp4",
+      "file": "abb2e3bff91771d3.mp4",
+      "seconds": 3.0,
+      "audio": false,
+      "peaks": [],
+      "quiet": [],
+      "sampled": 3.0,
+      "kind": "video"
+    },
+    "047a53e55dd1b561": {
+      "id": "047a53e55dd1b561",
+      "name": "Original score.m4a",
+      "file": "047a53e55dd1b561.m4a",
+      "seconds": 15.019,
+      "audio": true,
+      "peaks": [],
+      "quiet": [],
+      "sampled": 0,
+      "kind": "audio"
+    }
+  },
+  "references": [
+    {
+      "asset": "743676a29a5d96bf",
+      "label": "Original 15-second cut",
+      "note": "Follow the circle across the palette change at 5.5 seconds. Try a close crop of the final pattern before revealing its construction."
+    }
+  ],
+  "history": [
+    {
+      "frames": 435,
+      "duration": 14.5,
+      "audio_seconds": 14.5,
+      "checks": {
+        "size": true,
+        "frames": true,
+        "rate": true,
+        "time": true,
+        "sync": true,
+        "codecs": true,
+        "audio": true
+      },
+      "peak_db": -0.5,
+      "id": "fadde68a9caea50f7b6a",
+      "variant": "A1",
+      "width": 720,
+      "hook": "This started as one circle.",
+      "close": "Try the Astra Motion starter.",
+      "rev": 1,
+      "cards": 0
+    },
+    {
+      "frames": 435,
+      "duration": 14.5,
+      "audio_seconds": 14.5,
+      "checks": {
+        "size": true,
+        "frames": true,
+        "rate": true,
+        "time": true,
+        "sync": true,
+        "codecs": true,
+        "audio": true
+      },
+      "peak_db": -0.5,
+      "id": "110bd62f59a04379233e",
+      "variant": "B1",
+      "width": 720,
+      "hook": "Guess how many rings.",
+      "close": "Try the Astra Motion starter.",
+      "rev": 1,
+      "cards": 0
+    },
+    {
+      "frames": 435,
+      "duration": 14.5,
+      "audio_seconds": 14.5,
+      "checks": {
+        "size": true,
+        "frames": true,
+        "rate": true,
+        "time": true,
+        "sync": true,
+        "codecs": true,
+        "audio": true
+      },
+      "peak_db": -0.5,
+      "id": "71e2fa1d46055597211d",
+      "variant": "C1",
+      "width": 720,
+      "hook": "That twist is a tiny rotation.",
+      "close": "Try the Astra Motion starter.",
+      "rev": 1,
+      "cards": 0
+    }
+  ],
+  "results": {}
+}

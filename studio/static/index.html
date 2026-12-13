@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>Astra UGC Factory</title>
+    <link rel="icon" href="/static/mark.svg" />
+    <link rel="stylesheet" href="/static/studio.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        ><img alt="" src="/static/mark.svg" width="36" height="36" /><b
+          >Astra</b
+        >
+        <span>UGC Factory</span></a
+      >
+      <div class="tools">
+        <span id="saved" role="status">Opening…</span
+        ><select aria-label="Campaign" id="projects"></select>
+        <button class="black" data-act="new">
+          <i data-i="plus"></i>New campaign
+        </button>
+      </div>
+    </header>
+    <main id="desk" hidden>
+      <div class="workspace">
+        <div class="heading">
+          <div>
+            <div class="kicker" id="eyebrow"></div>
+            <h1 id="title"></h1>
+          </div>
+          <button data-act="configure" class="soft">
+            <i data-i="sliders"></i>Mix &amp; captions
+          </button>
+        </div>
+        <nav id="tabs" aria-label="Workspace"></nav>
+        <section id="panel" aria-live="off"></section>
+      </div>
+      <aside id="monitor" aria-label="Preview">
+        <div class="bar">
+          <span class="light"></span><span id="viewlabel">CUT A1</span
+          ><span id="format">9:16</span>
+        </div>
+        <div id="screen"></div>
+        <div id="strip"></div>
+        <div class="bar export">
+          <button class="yellow" data-act="export" id="render"></button
+          ><button
+            data-act="watch"
+            id="watch"
+            title="Open this export"
+            aria-label="Open this export"
+          >
+            <i data-i="expand"></i>
+          </button>
+        </div>
+        <div id="progress" role="status" hidden></div>
+      </aside>
+    </main>
+    <div id="toast" role="status" hidden></div>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div id="inside"></div>
+    </dialog>
+    <noscript>This editor needs JavaScript enabled.</noscript>
+  </body>
+</html>

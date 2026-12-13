@@ -1,0 +1,68 @@
+{
+  "variant": "A1",
+  "width": 720,
+  "beats": [
+    {
+      "line": "This started as one circle.",
+      "shot": "Open on the finished loop. Let it turn before the cut.",
+      "asset": "c58e78bc22f6209d",
+      "start": 0,
+      "seconds": 2.4,
+      "mute": false,
+      "fit": "fill",
+      "key": "A",
+      "frames": 72
+    },
+    {
+      "line": "First, draw one ring.",
+      "shot": "Follow the red point around its center.",
+      "asset": "cfc1e29bfc7b2412",
+      "start": 0,
+      "seconds": 2.7,
+      "mute": false,
+      "fit": "fill",
+      "key": "demo",
+      "frames": 81
+    },
+    {
+      "line": "Now make 48 of them.",
+      "shot": "Keep the same center as the copies fan apart.",
+      "asset": "a321b8b1a91a1111",
+      "start": 0,
+      "seconds": 2.8,
+      "mute": false,
+      "fit": "fill",
+      "key": "proof",
+      "frames": 84
+    },
+    {
+      "line": "Turn each copy a little.",
+      "shot": "Show the open fan turning into a closed loop.",
+      "asset": "85bb95a167beddea",
+      "start": 0,
+      "seconds": 3.6,
+      "mute": false,
+      "fit": "fill",
+      "key": "result",
+      "frames": 108
+    },
+    {
+      "line": "Try the Astra Motion starter.",
+      "shot": "Land on the wordmark and leave a beat.",
+      "asset": "abb2e3bff91771d3",
+      "start": 0,
+      "seconds": 3,
+      "mute": false,
+      "fit": "fill",
+      "key": "1",
+      "frames": 90
+    }
+  ],
+  "product": "Astra Motion",
+  "disclosure": "",
+  "style": "paper",
+  "music": "047a53e55dd1b561",
+  "voice": "",
+  "bed": 85,
+  "position": "lower"
+}
